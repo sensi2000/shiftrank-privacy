@@ -1,13 +1,573 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ShiftRank — سیاست حفظ حریم خصوصی / Privacy Policy</title>
-  <link rel="canonical" href="privacy-policy.html">
-  <meta http-equiv="refresh" content="0; url=privacy-policy.html">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سیاست حفظ حریم خصوصی | ShiftRank — Privacy Policy</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f1f5f9;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #e2e8f0;
+    --accent: #4f46e5;
+    --accent-soft: #eef2ff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --border: #334155;
+      --accent: #818cf8;
+      --accent-soft: rgba(129, 140, 248, 0.12);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 16px 56px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Vazirmatn, "Segoe UI", Tahoma, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+  }
+  main {
+    max-width: 820px;
+    margin: 0 auto;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px 26px 32px;
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 999px;
+    padding: 5px 12px;
+    margin-bottom: 18px;
+  }
+  h1 { font-size: 22px; line-height: 1.6; margin: 0 0 8px; }
+  h2 {
+    font-size: 19px;
+    line-height: 1.6;
+    margin: 0 0 14px;
+    padding-top: 26px;
+    border-top: 1px solid var(--border);
+  }
+  h3 { font-size: 16px; margin: 22px 0 10px; }
+  p { margin: 0 0 14px; }
+  .meta { color: var(--muted); font-size: 13px; margin: 0 0 18px; }
+  ul { margin: 0 0 14px; padding-inline-start: 22px; }
+  li { margin: 0 0 8px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover, a:focus-visible { text-decoration: underline; }
+  .table-wrap { overflow-x: auto; margin: 0 0 16px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: start;
+    vertical-align: top;
+  }
+  th { background: var(--accent-soft); font-weight: 700; }
+  .en { direction: ltr; text-align: left; font-family: "Segoe UI", system-ui, Arial, sans-serif; line-height: 1.8; }
+  .en h2 { text-align: left; }
+  .contact {
+    margin: 0;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: var(--accent-soft);
+    border: 1px solid var(--border);
+  }
+  .contact bdi { unicode-bidi: isolate; }
+  .divider { margin: 34px 0 0; border: 0; border-top: 2px solid var(--border); }
+  @media (max-width: 520px) {
+    main { padding: 22px 18px 26px; border-radius: 12px; }
+    h1 { font-size: 19px; }
+    h2 { font-size: 17px; }
+  }
+</style>
 </head>
 <body>
-  <p><a href="privacy-policy.html">سیاست حفظ حریم خصوصی / Privacy Policy</a></p>
+<main class="doc">
+
+  <span class="brand">ShiftRank</span>
+
+  <!-- ==================== فارسی ==================== -->
+  <h1>سیاست حفظ حریم خصوصی</h1>
+  <p class="meta">آخرین به‌روزرسانی: ۲۷ نوامبر ۲۰۲۶ — جایگزین نسخهٔ قبلی</p>
+
+  <p>
+    این سیاست برای افزونهٔ مرورگر ShiftRank و صفحه‌های داخلی آن اعمال می‌شود و توضیح می‌دهد
+    چه داده‌هایی پردازش می‌شود، چطور استفاده و ذخیره می‌شود، و با چه سرویس‌هایی به اشتراک
+    گذاشته می‌شود. افزونه فقط صفحه‌ای را تحلیل می‌کند که کاربر خودش آن را باز می‌کند یا
+    آدرسش را در ابزارهای افزونه وارد می‌کند.
+  </p>
+
+  <h3>خلاصه</h3>
+  <ul>
+    <li>تحلیل صفحه به‌صورت محلی در مرورگر شما انجام می‌شود و محتوای HTML صفحه به سرورهای ما ارسال نمی‌شود.</li>
+    <li>حساب کاربری نداریم و پایگاه دادهٔ کاربران یا آدرس‌های تحلیل‌شده نگه نمی‌داریم.</li>
+    <li>داده‌ها را نمی‌فروشیم، اجاره نمی‌دهیم و برای تبلیغات یا ردیابی به اشتراک نمی‌گذاریم؛ ابزار آنالیتیکس یا پیکسل ردیابی هم نداریم.</li>
+    <li>داده فقط برای اجرای همان قابلیتی که شما درخواست می‌کنید و فقط به سرویس‌های فهرست‌شده در بخش ۴ ارسال می‌شود.</li>
+  </ul>
+
+  <h2>۱. داده‌هایی که پردازش می‌کنیم</h2>
+
+  <h3>۱-۱. محتوای صفحه‌ای که تحلیل می‌کنید</h3>
+  <p>
+    هنگام بازکردن افزونه روی یک صفحه، افزونه همان صفحه را در مرورگر شما می‌خواند تا گزارش
+    بسازد: عنوان، متا تگ‌ها (description، robots، canonical، Open Graph، hreflang)،
+    تیترها، لینک‌ها، تصاویر، دادهٔ ساختاریافته (JSON-LD و Microdata)، robots.txt،
+    llms.txt، سایت‌مپ و هدرهای پاسخ سرور (کد وضعیت، زنجیرهٔ ریدایرکت، X-Robots-Tag،
+    Content-Encoding). این محتوا در مرورگر شما پردازش می‌شود و به سرورهای ما فرستاده نمی‌شود.
+  </p>
+
+  <h3>۱-۲. نشانی‌ها (URL)</h3>
+  <p>
+    آدرس تب فعال، آدرس لینک‌ها، تصاویر و سایت‌مپ‌های همان صفحه، و آدرس‌هایی که خودتان در
+    ابزارهایی مثل مرورگر سایت‌مپ، مقایسهٔ JS، Lighthouse/PageSpeed یا دانلود Markdown وارد می‌کنید.
+  </p>
+
+  <h3>۱-۳. عبارت‌هایی که تایپ می‌کنید</h3>
+  <p>
+    کلمه‌های کلیدی که در ابزار «تحقیق کلمه کلیدی» و «رتبه‌سنج» وارد می‌کنید.
+  </p>
+
+  <h3>۱-۴. دادهٔ فنی و عملکردی</h3>
+  <p>
+    زمان‌بندی بارگذاری صفحه و حجم منابع (از Performance API مرورگر)، موقعیت سرور سایت
+    تحلیل‌شده بر اساس نام دامنه، و تاریخ انقضای گواهی TLS همان سایت.
+  </p>
+
+  <h3>۱-۵. تنظیمات و کش‌های موقت</h3>
+  <p>تنظیمات شما و نتیجهٔ موقت بررسی‌ها (بخش ۵).</p>
+
+  <h3>۱-۶. کوکی‌ها</h3>
+  <p>
+    کوکی‌ها فقط در دو حالت پردازش می‌شوند:
+  </p>
+  <ul>
+    <li>
+      <b>قابلیت اختیاری «بلاک کوکی»:</b> اگر آن را برای سایتی فعال کنید، افزونه کوکی‌های
+      همان سایت را می‌خواند، یک نسخهٔ موقت در حافظهٔ محلی افزونه نگه می‌دارد، برای همان تب
+      حذف می‌کند و هنگام خاموش‌کردن قابلیت بازمی‌گرداند. مقدار کوکی‌ها از دستگاه شما خارج
+      نمی‌شود. این تنها استفادهٔ افزونه از مجوز «cookies» است.
+    </li>
+    <li>
+      <b>ابزار رتبه‌سنج:</b> برای گرفتن نتایج جستجوی واقعی، درخواست به google.com از طرف
+      مرورگر شما و همراه با کوکی‌های نشست گوگل ارسال می‌شود تا نتیجه مثل مرورگر عادی باشد.
+      افزونه خودش کوکی‌های گوگل را نمی‌خواند، ذخیره یا به جای دیگری ارسال نمی‌کند. اگر
+      نمی‌خواهید این کوکی‌ها همراه درخواست بروند، از حساب گوگل خارج شوید یا از این ابزار
+      استفاده نکنید.
+    </li>
+  </ul>
+
+  <h3>۱-۷. داده‌ای که جمع نمی‌کنیم</h3>
+  <p>
+    نام، ایمیل، شماره تماس، آدرس، موقعیت دقیق مکانی، دادهٔ سلامت، مالی یا بیومتریک شما را
+    جمع نمی‌کنیم و تایپ‌ها یا سابقهٔ مرور شما را فراتر از آدرس‌های توضیح‌داده‌شده ثبت نمی‌کنیم.
+    در صفحه‌های Google Search Console افزونه فقط نمایش صفحه را به‌صورت محلی بهتر می‌کند و
+    داده‌ای از آن خارج نمی‌کند.
+  </p>
+
+  <p>
+    بیشتر داده‌هایی که به سرویس‌های بخش ۴ ارسال می‌شود از نوع عمومی است (آدرس صفحهٔ قابل مشاهده،
+    دامنه، عبارت جستجو) و شامل نام، ایمیل، رمز عبور یا دادهٔ مالی نیست. با این حال، چون سیاست
+    فروشگاه کروم هرگونه دادهٔ کاربر — از جمله آدرس‌های بررسی‌شده و عبارت‌های تایپ‌شده — را شامل
+    می‌شود، این ارسال و گیرندگان آن را کامل اعلام می‌کنیم.
+  </p>
+
+  <h2>۲. نحوهٔ استفاده از داده‌ها</h2>
+  <ul>
+    <li>ساخت گزارش سئو و اجرای قابلیت‌هایی که شما درخواست می‌کنید.</li>
+    <li>ذخیرهٔ تنظیمات و کش نتایج برای کاهش درخواست‌های تکراری.</li>
+    <li>نمایش کد وضعیت HTTP، ریدایرکت‌ها و هدرهای پاسخ صفحه.</li>
+  </ul>
+  <p>
+    داده‌ها را برای تبلیغات، اعتبارسنجی مالی، وام‌دهی یا هر هدف بی‌ربط با عملکرد افزونه
+    استفاده نمی‌کنیم و هیچ انسانی اجازهٔ خواندن داده‌های شما را ندارد. هدرهای پاسخ ناوبری
+    تب‌ها فقط در حافظهٔ افزونه و برای نمایش زنجیرهٔ وضعیت نگه داشته می‌شود و جایی ارسال نمی‌شود.
+  </p>
+
+  <h2>۳. ذخیره‌سازی و مدت نگهداری</h2>
+  <p>
+    نتیجهٔ تحلیل‌ها و تنظیمات روی دستگاه شما ذخیره می‌شود:
+  </p>
+  <ul>
+    <li>افزونه: تنظیمات (در صورت فعال‌بودن Chrome Sync از طریق پروفایل کروم سینک می‌شود)، کش تاریخ انقضای SSL تا ۲۴ ساعت، Core Web Vitals تا ۵ ساعت، ترندها تا ۲ ساعت، موقعیت سرور تا ۱۰ ساعت، دادهٔ کلمات کلیدی تا ۲۴ ساعت، دادهٔ سایت‌مپ تا پایان نشست، و نسخهٔ موقت کوکی‌ها تا خاموش‌کردن قابلیت بلاک کوکی.</li>
+    <li>حافظهٔ محلی مرورگر (localStorage): همان کش‌های موقت.</li>
+  </ul>
+  <p>
+    هر زمان می‌توانید با پاک‌کردن داده‌های افزونه یا حذف آن، این اطلاعات را از بین ببرید؛
+    حذف افزونه داده‌های محلی را پاک می‌کند. سرویس‌های ما درخواست‌ها را فقط در حافظه و برای
+    ساخت پاسخ پردازش می‌کنند و پایگاه دادهٔ کاربران یا آدرس‌های تحلیل‌شده نداریم. ارائه‌دهندهٔ
+    میزبانی (Cloudflare) ممکن است لاگ استاندارد زیرساخت (مانند IP، زمان و URL) را طبق سیاست
+    خودش نگه دارد.
+  </p>
+
+  <h2>۴. اشتراک‌گذاری با اشخاص ثالث</h2>
+  <p>
+    داده فقط زمانی و فقط به گیرندگان زیر ارسال می‌شود:
+  </p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>گیرنده</th><th>دادهٔ ارسالی</th><th>هدف</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>سرویس‌های خود افزونه روی Cloudflare Workers<br>
+            <span dir="ltr">cwv.sensi2000.workers.dev<br>shift-rank-api.sensi2000.workers.dev<br>top-keywords.sensi2000.workers.dev<br>gps.sensi2000.workers.dev</span>
+          </td>
+          <td>آدرس صفحه یا دامنه، نوع دستگاه (موبایل/دسکتاپ) یا عبارت جستجو</td>
+          <td>Core Web Vitals، موقعیت سرور، دادهٔ کلمات کلیدی، پروکسی PageSpeed</td>
+        </tr>
+        <tr>
+          <td>Cloudflare, Inc.</td>
+          <td>فرادادهٔ استاندارد درخواست (IP، زمان، URL) در لاگ زیرساخت</td>
+          <td>میزبانی و امنیت سرویس‌ها</td>
+        </tr>
+        <tr>
+          <td>Google LLC — Chrome UX Report API و PageSpeed Insights API</td>
+          <td>آدرس صفحه و نوع دستگاه</td>
+          <td>دادهٔ عملکرد عمومی</td>
+        </tr>
+        <tr>
+          <td>Google LLC — google.com و suggestqueries.google.com</td>
+          <td>عبارت جستجوی شما؛ در رتبه‌سنج، کوکی‌های نشست گوگل هم همراه درخواست ارسال می‌شود</td>
+          <td>پیشنهاد جستجو و سنجش رتبه</td>
+        </tr>
+        <tr>
+          <td>Google LLC — trends.google.com</td>
+          <td>فقط کد کشور</td>
+          <td>نمایش جستجوهای پرطرفدار</td>
+        </tr>
+        <tr>
+          <td>majento.ru</td>
+          <td>origin سایت تحلیل‌شده (پروتکل + دامنه)</td>
+          <td>دریافت تاریخ انقضای گواهی SSL</td>
+        </tr>
+        <tr>
+          <td>markdown.new</td>
+          <td>آدرس صفحه‌ای که خودتان دانلود می‌کنید</td>
+          <td>تبدیل صفحه به Markdown، فقط با کلیک شما</td>
+        </tr>
+        <tr>
+          <td>سایت‌هایی که تحلیل یا بررسی می‌کنید</td>
+          <td>درخواست مستقیم مرورگر (صفحه، robots.txt، llms.txt، سایت‌مپ، تصاویر، بررسی وضعیت لینک‌ها)</td>
+          <td>همان تحلیل درخواستی</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    سیاست حریم خصوصی گوگل در
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>
+    و Cloudflare در
+    <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">cloudflare.com/privacypolicy</a>
+    در دسترس است. اگر قانون ما را ملزم کند، ممکن است داده را افشا کنیم. داده‌ها را هرگز
+    نمی‌فروشیم یا اجاره نمی‌دهیم.
+  </p>
+
+  <h2>۵. مجوزها و دلیل نیاز به آن‌ها</h2>
+  <ul>
+    <li><b>activeTab و tabs:</b> شناسایی صفحه‌ای که باید تحلیل شود.</li>
+    <li><b>scripting:</b> تزریق اسکریپت تحلیل محلی در همان صفحه.</li>
+    <li><b>webRequest و webNavigation:</b> خواندن هدرهای پاسخ و زنجیرهٔ ریدایرکت صفحه، فقط در حافظه.</li>
+    <li><b>storage:</b> ذخیرهٔ محلی تنظیمات و کش‌ها.</li>
+    <li><b>cookies:</b> قابلیت اختیاری بلاک کوکی (بخش ۱-۶).</li>
+    <li><b>contentSettings:</b> کلیدهای اختیاری نمایش تصاویر و JavaScript برای تب فعلی.</li>
+    <li><b>declarativeNetRequest:</b> اعمال محلی قانون بلاک کوکی و تغییر User-Agent برای همان تب.</li>
+    <li><b>sidePanel:</b> نمایش پنل تحلیل.</li>
+    <li><b>دسترسی به http/https:</b> لازمهٔ خواندن صفحه، robots.txt، سایت‌مپ و منابع سایت‌هایی که خودتان تحلیل می‌کنید.</li>
+  </ul>
+
+  <h2>۶. امنیت</h2>
+  <p>
+    تمام ارتباط‌ها با سرویس‌های ما و اشخاص ثالث از HTTPS استفاده می‌کند. هیچ روش انتقال یا
+    ذخیره‌سازی صددرصد امن نیست؛ اما جمع‌آوری را به حداقل لازم برای هر قابلیت محدود می‌کنیم.
+  </p>
+
+  <h2>۷. انتخاب‌های شما</h2>
+  <ul>
+    <li>فقط صفحه‌هایی تحلیل می‌شوند که افزونه را روی آن‌ها باز می‌کنید.</li>
+    <li>با خاموش‌کردن قابلیت‌های اختیاری (بلاک کوکی، تغییر User-Agent، رتبه‌سنج)، دسترسی به دادهٔ مربوطه هم متوقف می‌شود.</li>
+    <li>با پاک‌کردن دادهٔ افزونه از تنظیمات یا حذف افزونه، کش و تنظیمات پاک می‌شود.</li>
+    <li>برای درخواست‌های رتبه‌سنج بدون کوکی، از حساب گوگل خارج شوید.</li>
+  </ul>
+
+  <h2>۸. کودکان</h2>
+  <p>این افزونه برای کودکان زیر ۱۳ سال طراحی نشده و آگاهانه داده‌ای از آن‌ها جمع نمی‌کنیم.</p>
+
+  <h2>۹. انتقال بین‌المللی</h2>
+  <p>
+    ارائه‌دهندگان سرویس (Google و Cloudflare) ممکن است درخواست‌ها را روی سرورهایی خارج از
+    کشور شما پردازش کنند و حفاظت‌های خودشان را طبق سیاست‌هایشان اعمال می‌کنند.
+  </p>
+
+  <h2>۱۰. تغییرات</h2>
+  <p>
+    ممکن است این سیاست به‌روزرسانی شود. تغییرات مهم با تاریخ «آخرین به‌روزرسانی» و در صورت
+    نیاز با اطلاع داخل افزونه اعلام می‌شود.
+  </p>
+
+  <h2>۱۱. تماس</h2>
+  <p class="contact">
+    سؤال یا درخواست: <a href="mailto:shiftrank.ir@gmail.com"><bdi>shiftrank.ir@gmail.com</bdi></a><br>
+    توسعه‌دهندهٔ افزونهٔ ShiftRank
+  </p>
+
+  <h2>۱۲. استفادهٔ محدود از داده‌های Google API</h2>
+  <p>
+    اگر افزونه به داده‌های Google API دسترسی داشته باشد، استفاده از آن اطلاعات تابع
+    «Chrome Web Store User Data Policy» از جمله الزامات «Limited Use» است.
+  </p>
+
+  <hr class="divider">
+
+  <!-- ==================== English ==================== -->
+  <div class="en" lang="en">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated: November 27, 2026 — replaces the previous version</p>
+
+    <p>
+      This policy applies to the ShiftRank browser extension and its in-extension pages. It
+      explains what data is processed, how it is used and stored, and with whom it is shared.
+      The extension analyzes only pages the user explicitly opens it on, or URLs the user
+      enters in its tools.
+    </p>
+
+    <h3>Summary</h3>
+    <ul>
+      <li>Page analysis runs locally in your browser; page HTML content is not uploaded to our servers.</li>
+      <li>We have no user accounts and do not keep a database of users or analyzed URLs.</li>
+      <li>We do not sell, rent, or share data for advertising or tracking, and we use no analytics or tracking pixels.</li>
+      <li>Data leaves your device only to the services listed in Section 4, only to deliver the feature you requested.</li>
+    </ul>
+
+    <h2>1. Data we process</h2>
+
+    <h3>1.1 Content of the page you analyze</h3>
+    <p>
+      When you open ShiftRank on a page, the extension reads that page in your browser to build
+      the report: title, meta tags (description, robots, canonical, Open Graph, hreflang),
+      headings, links, images, structured data (JSON-LD and Microdata), robots.txt, llms.txt,
+      sitemaps, and the server response headers (status code, redirect chain, X-Robots-Tag,
+      Content-Encoding). This content is processed in your browser and is not uploaded to our
+      servers.
+    </p>
+
+    <h3>1.2 Web addresses (URLs)</h3>
+    <p>
+      The active tab URL; URLs of links, images, and sitemaps on that page; and URLs you enter
+      in tools such as the sitemap explorer, JS comparison, Lighthouse/PageSpeed, or Markdown
+      download.
+    </p>
+
+    <h3>1.3 Query terms you type</h3>
+    <p>Keywords you enter in the Keyword Research and Rank Checker tools.</p>
+
+    <h3>1.4 Technical and performance data</h3>
+    <p>
+      Page load timings and resource sizes (from the browser Performance API), the server
+      location of the analyzed site derived from its hostname, and the TLS certificate expiry
+      of that site.
+    </p>
+
+    <h3>1.5 Settings and temporary caches</h3>
+    <p>Your preferences and short-lived result caches (see Section 3).</p>
+
+    <h3>1.6 Cookies</h3>
+    <p>Cookies are processed in only two cases:</p>
+    <ul>
+      <li>
+        <b>Optional "block cookies" feature:</b> if you enable it for a site, the extension
+        reads that site's cookies, keeps a temporary copy in extension-local storage, removes
+        them for that tab, and restores them when you turn the feature off. Cookie values never
+        leave your device. This is the only use of the "cookies" permission.
+      </li>
+      <li>
+        <b>Rank Checker:</b> to obtain real search results, requests to google.com are sent by
+        your browser together with your Google session cookies so results match a normal
+        browser. The extension itself does not read, store, or transmit those Google cookies
+        elsewhere. If you do not want session cookies included, sign out of Google or do not
+        use this tool.
+      </li>
+    </ul>
+
+    <h3>1.7 Data we do not collect</h3>
+    <p>
+      We do not collect your name, email, phone, address, precise location, health, financial,
+      or biometric data, and we do not record your keystrokes or browsing history beyond the
+      URLs described above. On Google Search Console pages the extension only enhances the page
+      locally and sends nothing out.
+    </p>
+
+    <p>
+      Most data sent to the services in Section 4 is publicly visible information (a page URL,
+      a domain, a search query) and does not include your name, email, password, or financial
+      data. However, because Chrome Web Store policy treats any user data — including analyzed
+      URLs and typed queries — as requiring disclosure, we disclose these transfers and their
+      recipients in full.
+    </p>
+
+    <h2>2. How we use data</h2>
+    <ul>
+      <li>To generate SEO reports and run the features you request.</li>
+      <li>To remember your settings and cache results to reduce repeated requests.</li>
+      <li>To display HTTP status, redirects, and page response headers.</li>
+    </ul>
+    <p>
+      We do not use data for advertising, creditworthiness, lending, or any purpose unrelated
+      to the extension's features, and no human is allowed to read your data. Navigation
+      response headers of open tabs are held only in extension memory to display the status
+      chain and are never transmitted.
+    </p>
+
+    <h2>3. Storage and retention</h2>
+    <p>Analysis results and settings are stored on your device:</p>
+    <ul>
+      <li>Extension storage: settings (synced through your Chrome profile if Chrome Sync is enabled), SSL expiry cache up to 24 hours, Core Web Vitals up to 5 hours, trends up to 2 hours, server location up to 10 hours, keyword data up to 24 hours, sitemap data for the session, and temporary cookie snapshots until the cookie-blocking feature is turned off.</li>
+      <li>Browser local storage: the same short-lived caches.</li>
+    </ul>
+    <p>
+      You can remove this at any time by clearing the extension's data or uninstalling it;
+      uninstalling removes locally stored data. Our services process requests in memory only to
+      produce a response, and we maintain no database of users or analyzed URLs. Our hosting
+      provider (Cloudflare) may retain standard infrastructure logs (such as IP, time, and URL)
+      under its own policy.
+    </p>
+
+    <h2>4. Sharing with third parties</h2>
+    <p>Data is sent only when needed and only to the following recipients:</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Recipient</th><th>Data sent</th><th>Purpose</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Our services on Cloudflare Workers<br>
+              <span>cwv.sensi2000.workers.dev<br>shift-rank-api.sensi2000.workers.dev<br>top-keywords.sensi2000.workers.dev<br>gps.sensi2000.workers.dev</span>
+            </td>
+            <td>Page URL or domain, device type (mobile/desktop), or search query</td>
+            <td>Core Web Vitals, server location, keyword data, PageSpeed proxy</td>
+          </tr>
+          <tr>
+            <td>Cloudflare, Inc.</td>
+            <td>Standard request metadata (IP, time, URL) in infrastructure logs</td>
+            <td>Hosting and security</td>
+          </tr>
+          <tr>
+            <td>Google LLC — Chrome UX Report API and PageSpeed Insights API</td>
+            <td>Page URL and device type</td>
+            <td>Public performance data</td>
+          </tr>
+          <tr>
+            <td>Google LLC — google.com and suggestqueries.google.com</td>
+            <td>Your search query; for the Rank Checker, your Google session cookies are included with the request</td>
+            <td>Search suggestions and rank checking</td>
+          </tr>
+          <tr>
+            <td>Google LLC — trends.google.com</td>
+            <td>Country code only</td>
+            <td>Trending searches</td>
+          </tr>
+          <tr>
+            <td>majento.ru</td>
+            <td>Origin of the analyzed site (scheme + host)</td>
+            <td>TLS certificate expiry lookup</td>
+          </tr>
+          <tr>
+            <td>markdown.new</td>
+            <td>URL of the page you choose to download</td>
+            <td>Markdown conversion, only on your click</td>
+          </tr>
+          <tr>
+            <td>Websites you analyze or check</td>
+            <td>Direct browser requests (page, robots.txt, llms.txt, sitemaps, images, link-status checks)</td>
+            <td>The analysis itself</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      Google's privacy policy is available at
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>
+      and Cloudflare's at
+      <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">cloudflare.com/privacypolicy</a>.
+      We may disclose data if required by law. We never sell or rent data.
+    </p>
+
+    <h2>5. Permissions and why they are needed</h2>
+    <ul>
+      <li><b>activeTab, tabs:</b> identify the page to analyze.</li>
+      <li><b>scripting:</b> inject the local analysis script into that page.</li>
+      <li><b>webRequest, webNavigation:</b> read response headers and redirect chains of the page, in memory only.</li>
+      <li><b>storage:</b> save settings and caches locally.</li>
+      <li><b>cookies:</b> optional cookie-blocking feature (Section 1.6).</li>
+      <li><b>contentSettings:</b> optional toggles for images/JavaScript on the current tab.</li>
+      <li><b>declarativeNetRequest:</b> apply per-tab cookie blocking and User-Agent override rules locally.</li>
+      <li><b>sidePanel:</b> display the analysis panel.</li>
+      <li><b>Host permissions (http/https):</b> required to fetch pages, robots.txt, sitemaps, and assets of the sites you choose to analyze.</li>
+    </ul>
+
+    <h2>6. Security</h2>
+    <p>
+      All communication with our services and third parties uses HTTPS. No method of
+      transmission or storage is fully secure, but we limit collection to what each feature
+      requires.
+    </p>
+
+    <h2>7. Your choices</h2>
+    <ul>
+      <li>Only pages you open the extension on are analyzed.</li>
+      <li>Disabling optional features (cookie blocking, User-Agent override, rank checking) stops the related data access.</li>
+      <li>Clear the extension's data from settings or uninstall it to remove caches and settings.</li>
+      <li>Sign out of Google to use the Rank Checker without session cookies.</li>
+    </ul>
+
+    <h2>8. Children</h2>
+    <p>The extension is not directed to children under 13 and we do not knowingly collect their data.</p>
+
+    <h2>9. International transfers</h2>
+    <p>
+      Service providers (Google and Cloudflare) may process requests on servers outside your
+      country and apply their own safeguards under their policies.
+    </p>
+
+    <h2>10. Changes</h2>
+    <p>
+      We may update this policy. Material changes will be reflected by the "Last updated" date
+      and, where appropriate, an in-product notice.
+    </p>
+
+    <h2>11. Contact</h2>
+    <p class="contact">
+      Questions or requests: <a href="mailto:shiftrank.ir@gmail.com">shiftrank.ir@gmail.com</a><br>
+      ShiftRank extension developer
+    </p>
+
+    <h2>12. Limited Use of Google API data</h2>
+    <p>
+      If the extension accesses data from Google APIs, its use of that information adheres to
+      the Chrome Web Store User Data Policy, including the Limited Use requirements.
+    </p>
+  </div>
+
+</main>
 </body>
 </html>
